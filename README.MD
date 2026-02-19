@@ -178,4 +178,5 @@ User experience
 
 For early access, partnerships, or collaboration:
 
-🌐 Website: Coming Soon#
+🌐 Website: Coming Soon...
+
